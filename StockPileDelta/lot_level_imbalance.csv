@@ -1,0 +1,105 @@
+Window,Lot,Description,SumResidualIn,SumResidualOut,NetImbalance
+Stockpile1210.csv -> Stockpile1211.csv,10011004,PITSCRAP @ LC1,0,5800,-5800
+Stockpile1210.csv -> Stockpile1211.csv,10011414,Frag @LC2 NEW,385880,91000,294880
+Stockpile1210.csv -> Stockpile1211.csv,10011425,Middletown @ Mainline EAST,0,7950,-7950
+Stockpile1210.csv -> Stockpile1211.csv,10011446,HBI @LC3 NEW,0,0,0
+Stockpile1210.csv -> Stockpile1211.csv,10011503,409St @ LC3 NEW,424260,8000,416260
+Stockpile1210.csv -> Stockpile1211.csv,10011509,430@LC3 NEW,67300,0,67300
+Stockpile1210.csv -> Stockpile1211.csv,10011512,C-FINES,102220,59720,42500
+Stockpile1210.csv -> Stockpile1211.csv,10011513,409 Converters @LC3 NEW,57540,10100,47440
+Stockpile1210.csv -> Stockpile1211.csv,10011516,409Ni Scrap New,19360,0,19360
+Stockpile1210.csv -> Stockpile1211.csv,10011521,435St@LC2 NEW,65780,0,65780
+Stockpile1210.csv -> Stockpile1211.csv,10011533,181/409 Blend @ LC3,173850,85000,88850
+Stockpile1210.csv -> Stockpile1211.csv,10011540,430 Tundish,29680,0,29680
+Stockpile1210.csv -> Stockpile1211.csv,10011543,436 Tundish NEW,46700,0,46700
+Stockpile1210.csv -> Stockpile1211.csv,10011557,181 HOME NEW,0,0,0
+Stockpile1210.csv -> Stockpile1211.csv,10011558,181St@LC3 NEW,43300,0,43300
+Stockpile1210.csv -> Stockpile1211.csv,10011559,181 Tundish,24460,0,24460
+Stockpile1210.csv -> Stockpile1211.csv,10011562,151 TUNDISH,69500,0,69500
+Stockpile1210.csv -> Stockpile1211.csv,10011647,409 TUNDISH,118660,0,118660
+Stockpile1210.csv -> Stockpile1211.csv,10011650,409 NI Tundish,39780,0,39780
+Stockpile1210.csv -> Stockpile1211.csv,10011654,181 Reclaim,0,0,0
+Stockpile1210.csv -> Stockpile1211.csv,10011657,436 @ LC3 NEW 11-10-26,323920,0,323920
+Stockpile1210.csv -> Stockpile1211.csv,10011660,430/409 @ LC3,358390,0,358390
+Stockpile1210.csv -> Stockpile1211.csv,10011668,439 Tundish,71080,0,71080
+Stockpile1210.csv -> Stockpile1211.csv,10011669,439 HOME UNPREPARED,51580,0,51580
+Stockpile1210.csv -> Stockpile1211.csv,10012170,55% CH CR 50.20% (Bay3/4),1000520,55890,944630
+Stockpile1210.csv -> Stockpile1211.csv,10012284,75% SILICON NEW,45660,2300,43360
+Stockpile1210.csv -> Stockpile1211.csv,10031006,EAF LIME,49440,13560,35880
+Stockpile1210.csv -> Stockpile1211.csv,10031008,DOLO LIME,0,3340,-3340
+Stockpile1210.csv -> Stockpile1211.csv,10031009,DOLO BRICK,0,0,0
+Stockpile1211.csv -> Stockpile1214.csv,10011004,PITSCRAP @ LC1,0,-5800,5800
+Stockpile1211.csv -> Stockpile1214.csv,10011414,Frag @LC2 NEW,-385880,-91000,-294880
+Stockpile1211.csv -> Stockpile1214.csv,10011425,Middletown @ Mainline EAST,0,-7950,7950
+Stockpile1211.csv -> Stockpile1214.csv,10011446,HBI @LC3 NEW,0,0,0
+Stockpile1211.csv -> Stockpile1214.csv,10011503,409St @ LC3 NEW,-382300,-8000,-374300
+Stockpile1211.csv -> Stockpile1214.csv,10011509,430 STAINLESS @LC2,-67300,0,-67300
+Stockpile1211.csv -> Stockpile1214.csv,10011512,409 Reclaim,-42500,0,-42500
+Stockpile1211.csv -> Stockpile1214.csv,10011513,409 Converters @LC3 NEW,-57540,-10100,-47440
+Stockpile1211.csv -> Stockpile1214.csv,10011521,435St@LC2 NEW,-65780,0,-65780
+Stockpile1211.csv -> Stockpile1214.csv,10011533,181/409 @ ReadyLine,-173850,-85000,-88850
+Stockpile1211.csv -> Stockpile1214.csv,10011557,181 HOME NEW,0,0,0
+Stockpile1211.csv -> Stockpile1214.csv,10011558,181St@LC3 NEW,-43300,0,-43300
+Stockpile1211.csv -> Stockpile1214.csv,10011654,181 Reclaim,0,0,0
+Stockpile1211.csv -> Stockpile1214.csv,10011657,436 @ LC3 NEW 11-10-26,-323920,0,-323920
+Stockpile1211.csv -> Stockpile1214.csv,10011660,430/409 @ LC3,-156040,0,-156040
+Stockpile1211.csv -> Stockpile1214.csv,10012170,55% CH CR 50.20% (Bay3/4),-999980,-42610,-957370
+Stockpile1211.csv -> Stockpile1214.csv,10012284,75% SILICON NEW,-45660,-2160,-43500
+Stockpile1211.csv -> Stockpile1214.csv,10012360,MOLY BARRELS NEW,4790,0,4790
+Stockpile1211.csv -> Stockpile1214.csv,10031006,EAF LIME,-49440,-13560,-35880
+Stockpile1211.csv -> Stockpile1214.csv,10031008,DOLO LIME,0,-3300,3300
+Stockpile1214.csv -> Stockpile1215.csv,10011004,PITSCRAP @ LC1,0,0,0
+Stockpile1214.csv -> Stockpile1215.csv,10011414,Frag @LC2 NEW,281600,438800,-157200
+Stockpile1214.csv -> Stockpile1215.csv,10011425,Middletown @ Mainline EAST,0,0,0
+Stockpile1214.csv -> Stockpile1215.csv,10011446,HBI,122600,157500,-34900
+Stockpile1214.csv -> Stockpile1215.csv,10011503,409St @ The Point,108250,132400,-24150
+Stockpile1214.csv -> Stockpile1215.csv,10011509,430 STAINLESS @LC2,61940,75150,-13210
+Stockpile1214.csv -> Stockpile1215.csv,10011512,B-SCRAP,0,0,0
+Stockpile1214.csv -> Stockpile1215.csv,10011513,409 CONV @ The Point,182350,182350,0
+Stockpile1214.csv -> Stockpile1215.csv,10011516,409Ni Scrap New,0,0,0
+Stockpile1214.csv -> Stockpile1215.csv,10011521,435St@LC2 NEW,66200,0,66200
+Stockpile1214.csv -> Stockpile1215.csv,10011528,409 HOME remote pile,20450,20450,0
+Stockpile1214.csv -> Stockpile1215.csv,10011533,181/409 @ ReadyLine,88700,113300,-24600
+Stockpile1214.csv -> Stockpile1215.csv,10011557,181 HOME NEW,0,34000,-34000
+Stockpile1214.csv -> Stockpile1215.csv,10011558,181St@LC3 NEW,34000,0,34000
+Stockpile1214.csv -> Stockpile1215.csv,10011657,436 @ LC3 NEW 11-10-26,0,30250,-30250
+Stockpile1214.csv -> Stockpile1215.csv,10011660,430/409 @ LC3,0,99850,-99850
+Stockpile1214.csv -> Stockpile1215.csv,10011667,439 RECLAIM,0,30300,-30300
+Stockpile1214.csv -> Stockpile1215.csv,10011668,439 Tundish,0,0,0
+Stockpile1214.csv -> Stockpile1215.csv,10011669,439 HOME,0,0,0
+Stockpile1214.csv -> Stockpile1215.csv,10012170,55% CH CR 50.20% (Bay3/4),0,216570,-216570
+Stockpile1214.csv -> Stockpile1215.csv,10012284,75% SILICON NEW,0,3640,-3640
+Stockpile1214.csv -> Stockpile1215.csv,10031006,EAF LIME,53360,35250,18110
+Stockpile1214.csv -> Stockpile1215.csv,10031008,DOLO LIME,0,14960,-14960
+Stockpile1210.csv -> Stockpile1215.csv,10011004,PITSCRAP @ LC1,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011414,Frag @LC2 NEW,281600,438800,-157200
+Stockpile1210.csv -> Stockpile1215.csv,10011425,Middletown @ Mainline EAST,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011446,HBI,122600,157500,-34900
+Stockpile1210.csv -> Stockpile1215.csv,10011503,409St @ The Point,108250,132400,-24150
+Stockpile1210.csv -> Stockpile1215.csv,10011509,430 STAINLESS @LC2,61940,75150,-13210
+Stockpile1210.csv -> Stockpile1215.csv,10011512,409 Reclaim,59720,59720,0
+Stockpile1210.csv -> Stockpile1215.csv,10011513,409 CONV @ The Point,182350,182350,0
+Stockpile1210.csv -> Stockpile1215.csv,10011516,409Ni Scrap New,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011521,435St@LC2 NEW,66200,0,66200
+Stockpile1210.csv -> Stockpile1215.csv,10011528,409 HOME remote pile,20450,20450,0
+Stockpile1210.csv -> Stockpile1215.csv,10011533,181/409 @ ReadyLine,76500,113300,-36800
+Stockpile1210.csv -> Stockpile1215.csv,10011540,430 Tundish,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011543,436 Tundish NEW,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011557,181 HOME NEW,0,34000,-34000
+Stockpile1210.csv -> Stockpile1215.csv,10011558,181St@LC3 NEW,34000,0,34000
+Stockpile1210.csv -> Stockpile1215.csv,10011559,181 Tundish,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011562,151 TUNDISH,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011647,409 TUNDISH,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011650,409 NI Tundish,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011654,181 Reclaim,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011657,436 @ LC3 NEW 11-10-26,0,30250,-30250
+Stockpile1210.csv -> Stockpile1215.csv,10011660,430/409 @ LC3,0,99850,-99850
+Stockpile1210.csv -> Stockpile1215.csv,10011667,439 RECLAIM,0,30300,-30300
+Stockpile1210.csv -> Stockpile1215.csv,10011668,439 Tundish,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10011669,439 HOME,0,0,0
+Stockpile1210.csv -> Stockpile1215.csv,10012170,55% CH CR 50.20% (Bay3/4),540,229850,-229310
+Stockpile1210.csv -> Stockpile1215.csv,10012284,75% SILICON NEW,0,3780,-3780
+Stockpile1210.csv -> Stockpile1215.csv,10012360,MOLY BARRELS NEW,4790,0,4790
+Stockpile1210.csv -> Stockpile1215.csv,10031006,EAF LIME,53360,35250,18110
+Stockpile1210.csv -> Stockpile1215.csv,10031008,DOLO LIME,0,15000,-15000
+Stockpile1210.csv -> Stockpile1215.csv,10031009,DOLO BRICK,0,0,0
